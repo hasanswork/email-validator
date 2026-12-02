@@ -1,0 +1,17 @@
+Name,Email Address,City
+Plain Gmail,jane.doe@gmail.com,London
+Mixed case and spaces,  John.Smith@Outlook.COM ,Paris
+mailto prefix,mailto:Alex.Lee@Yahoo.com,Berlin
+Name and brackets,Sam Taylor <sam.taylor@icloud.com>,Madrid
+Two in one cell,pat.kim@gmail.com; chris.wu@outlook.com,Tokyo
+Duplicate,jane.doe@gmail.com,London
+Typo domain,maria.garcia@gmial.com,Lisbon
+Typo TLD,lee.chan@hotmail.con,Seoul
+Missing @,no.at.sign.gmail.com,Rome
+Double dot,bad..dots@gmail.com,Oslo
+Disposable,throwaway123@mailinator.com,Dublin
+No-reply,noreply@github.com,Austin
+Role inbox,info@python.org,Boston
+Placeholder,test@example.com,Nowhere
+Dead domain,someone@this-domain-does-not-exist-9f3k2.com,Nowhere
+Empty,,Nowhere
